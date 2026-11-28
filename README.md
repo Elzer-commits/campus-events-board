@@ -1,6 +1,6 @@
 # Campus Events Board
 
-Built by [Your Name].
+Built by [Mat].
 
 <!-- TODO 5.4: one sentence on what this project is. -->
 
